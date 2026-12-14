@@ -2,6 +2,7 @@
 
 SonicRelay Desktop is the desktop application responsible for capturing system audio on Windows, Linux, and macOS and publishing it to SonicRelay viewers with low latency. It is one part of the SonicRelay product and communicates with the shared [RelayControl](https://github.com/hugoalves-dev/dotnet_RelayControl) backend/control plane.
 
+
 Related projects:
 
 - [SonicRelay Mobile](https://github.com/hugoalves-dev/flutter_mobile-web_SonicRelay) — mobile audio viewer.
